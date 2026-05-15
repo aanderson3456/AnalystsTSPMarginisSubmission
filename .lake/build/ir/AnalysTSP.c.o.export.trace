@@ -1,0 +1,18 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "4b54c0b4798aff33.o",
+ "log":
+ [{"message":
+   ".> /Users/austinanderson/.elan/toolchains/leanprover--lean4---v4.28.0-rc1/bin/clang -c -o /Users/austinanderson/GitHub/MyLean4Code/AnalysTSP/.lake/build/ir/AnalysTSP.c.o.export /Users/austinanderson/GitHub/MyLean4Code/AnalysTSP/.lake/build/ir/AnalysTSP.c -I /Users/austinanderson/.elan/toolchains/leanprover--lean4---v4.28.0-rc1/include -fstack-clash-protection -fwrapv -fdata-sections -ffunction-sections -fvisibility=hidden -Wno-unused-command-line-argument --sysroot /Users/austinanderson/.elan/toolchains/leanprover--lean4---v4.28.0-rc1 -nostdinc -isystem /Users/austinanderson/.elan/toolchains/leanprover--lean4---v4.28.0-rc1/include/clang -O3 -DNDEBUG -DLEAN_EXPORTING",
+   "level": "trace"}],
+ "inputs":
+ [["AnalysTSP:c",
+   [["/Users/austinanderson/GitHub/MyLean4Code/AnalysTSP/.lake/build/ir/AnalysTSP.c",
+     "5a93a5957524676b"],
+    ["Lean 4.28.0, commit 3b0f2862196c6a8af9eb0025ee650252694013dd",
+     "612345b87aa96642"]]],
+  ["Lean 4.28.0, commit 3b0f2862196c6a8af9eb0025ee650252694013dd",
+   "612345b87aa96642"],
+  ["traceArgs: #[-O3, -DNDEBUG, -DLEAN_EXPORTING]", "c1efb66122fb2b9a"],
+  ["arm64-apple-darwin24.6.0", "77c16133d139df5a"]],
+ "depHash": "53478b3aa11344d9"}
