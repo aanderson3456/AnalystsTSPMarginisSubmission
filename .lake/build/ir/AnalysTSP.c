@@ -1,6 +1,6 @@
 // Lean compiler output
 // Module: AnalysTSP
-// Imports: public import Init public import Mathlib.Data.Set.Countable public import Mathlib.Data.Set.Function public import Mathlib.Data.Rat.Init public import Mathlib.Data.Rat.Cast.CharZero public import Mathlib.Data.Finset.Basic public import Mathlib.Logic.Function.Basic public import Mathlib.Algebra.Order.BigOperators.Group.Finset public import Init.Data.Int public import Init.Prelude public import Lean.Meta.Tactic.LibrarySearch public import Mathlib.Tactic.Linarith.Frontend public import Mathlib.Tactic.Ring.Basic public import Mathlib.Algebra.CharZero.Defs public import Mathlib.Algebra.Ring.Parity public import Mathlib.Algebra.Group.Even public import Mathlib.Algebra.Group.Basic public import Mathlib.Algebra.Algebra.Prod public import Mathlib.Data.Real.Basic public import Mathlib.Data.Real.Sqrt public import Mathlib.Topology.MetricSpace.Basic public import Mathlib.Topology.MetricSpace.Defs public import Mathlib.Topology.MetricSpace.Pseudo.Basic public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas public import Mathlib.Topology.MetricSpace.Pseudo.Pi
+// Imports: public import Init public meta import Init public import Mathlib.Data.Set.Countable public import Mathlib.Data.Set.Function public import Mathlib.Data.Rat.Init public import Mathlib.Data.Rat.Cast.CharZero public import Mathlib.Data.Finset.Basic public import Mathlib.Logic.Function.Basic public import Mathlib.Algebra.Order.BigOperators.Group.Finset public import Init.Data.Int public import Init.Prelude public import Lean.Meta.Tactic.LibrarySearch public import Mathlib.Tactic.Linarith.Frontend public import Mathlib.Tactic.Ring.Basic public import Mathlib.Algebra.CharZero.Defs public import Mathlib.Algebra.Ring.Parity public import Mathlib.Algebra.Group.Even public import Mathlib.Algebra.Group.Basic public import Mathlib.Algebra.Algebra.Prod public import Mathlib.Data.Real.Basic public import Mathlib.Data.Real.Sqrt public import Mathlib.Topology.MetricSpace.Basic public import Mathlib.Topology.MetricSpace.Defs public import Mathlib.Topology.MetricSpace.Pseudo.Basic public import Mathlib.Topology.MetricSpace.Pseudo.Lemmas public import Mathlib.Topology.MetricSpace.Pseudo.Pi
 #include <lean/lean.h>
 #if defined(__clang__)
 #pragma clang diagnostic ignored "-Wunused-parameter"
@@ -780,6 +780,7 @@ return v___x_183_;
 }
 }
 lean_object* initialize_Init(uint8_t builtin);
+lean_object* initialize_Init(uint8_t builtin);
 lean_object* initialize_mathlib_Mathlib_Data_Set_Countable(uint8_t builtin);
 lean_object* initialize_mathlib_Mathlib_Data_Set_Function(uint8_t builtin);
 lean_object* initialize_mathlib_Mathlib_Data_Rat_Init(uint8_t builtin);
@@ -809,6 +810,9 @@ LEAN_EXPORT lean_object* initialize_AnalysTSP_AnalysTSP(uint8_t builtin) {
 lean_object * res;
 if (_G_initialized) return lean_io_result_mk_ok(lean_box(0));
 _G_initialized = true;
+res = initialize_Init(builtin);
+if (lean_io_result_is_error(res)) return res;
+lean_dec_ref(res);
 res = initialize_Init(builtin);
 if (lean_io_result_is_error(res)) return res;
 lean_dec_ref(res);

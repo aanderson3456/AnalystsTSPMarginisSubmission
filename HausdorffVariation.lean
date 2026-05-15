@@ -139,7 +139,7 @@ lemma ediam_le_eVariationOn (φ : ℝ → ℝ × ℝ) (h_cont : Continuous φ)
     have hy_mem : y ∈ Icc A B := ⟨hy_ge, hy_le⟩
     exact eVariationOn.edist_le φ hx_mem hy_mem
   · rw [Set.not_nonempty_iff_eq_empty.mp h_empty, Set.image_empty, Metric.ediam_empty]
-    exact zero_le _
+    exact zero_le
 }
 
 /--
@@ -235,7 +235,7 @@ lemma uniform_segment_diameter_bounded (φ : ℝ → ℝ × ℝ) (h_cont : Conti
     exact ENNReal.ofReal_le_ofReal (le_of_lt h_uc_apply)
   · -- Empty subset limits trivially evaluate 0 metric spaces
     rw [Set.not_nonempty_iff_eq_empty.mp h_empty, Set.image_empty, Metric.ediam_empty]
-    exact zero_le _
+    exact zero_le
 }
 
 /--

@@ -1,6 +1,6 @@
 // Lean compiler output
 // Module: WeierstrassLimitR2
-// Imports: public import Init public import Mathlib.Data.Real.Basic public import Mathlib.Analysis.Normed.Group.Basic public import Mathlib.Data.Real.Sqrt public import Mathlib.Tactic.Linarith public import Mathlib.Data.Set.Basic public import Mathlib.Data.Set.Finite.Basic public import Mathlib.Data.Set.Finite.Lattice public import Mathlib.Logic.Function.Defs public import Mathlib.Tactic.Cases public import Mathlib.Data.Finite.Defs public import Mathlib.Data.Complex.Basic public import Mathlib.Analysis.Complex.Basic public import Mathlib.Analysis.Complex.Norm
+// Imports: public import Init public meta import Init public import Mathlib.Data.Real.Basic public import Mathlib.Analysis.Normed.Group.Basic public import Mathlib.Data.Real.Sqrt public import Mathlib.Tactic.Linarith public import Mathlib.Data.Set.Basic public import Mathlib.Data.Set.Finite.Basic public import Mathlib.Data.Set.Finite.Lattice public import Mathlib.Logic.Function.Defs public import Mathlib.Tactic.Cases public import Mathlib.Data.Finite.Defs public import Mathlib.Data.Complex.Basic public import Mathlib.Analysis.Complex.Basic public import Mathlib.Analysis.Complex.Norm
 #include <lean/lean.h>
 #if defined(__clang__)
 #pragma clang diagnostic ignored "-Wunused-parameter"
@@ -337,6 +337,7 @@ return v_res_99_;
 }
 }
 lean_object* initialize_Init(uint8_t builtin);
+lean_object* initialize_Init(uint8_t builtin);
 lean_object* initialize_mathlib_Mathlib_Data_Real_Basic(uint8_t builtin);
 lean_object* initialize_mathlib_Mathlib_Analysis_Normed_Group_Basic(uint8_t builtin);
 lean_object* initialize_mathlib_Mathlib_Data_Real_Sqrt(uint8_t builtin);
@@ -355,6 +356,9 @@ LEAN_EXPORT lean_object* initialize_AnalysTSP_WeierstrassLimitR2(uint8_t builtin
 lean_object * res;
 if (_G_initialized) return lean_io_result_mk_ok(lean_box(0));
 _G_initialized = true;
+res = initialize_Init(builtin);
+if (lean_io_result_is_error(res)) return res;
+lean_dec_ref(res);
 res = initialize_Init(builtin);
 if (lean_io_result_is_error(res)) return res;
 lean_dec_ref(res);
