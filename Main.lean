@@ -2,7 +2,8 @@
 Copyright (c) 2026 Austin Anderson and Tony Ou. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Austin Anderson, Tony Ou
-Assisted by Gemini and Claude (AI assistants)
+AnalysTSP.lean done without AI
+Other files assisted by AI: Gemini and Claude
 -/
 
 import Mathlib
